@@ -5,7 +5,7 @@ export function Footer() {
   return (
     <footer className="border-t bg-muted/30">
       <div className="container mx-auto px-4 py-12">
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <h3 className="text-lg font-bold mb-4">Dott.ssa Federica Franchi</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
@@ -15,38 +15,12 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-semibold mb-4">Link Rapidi</h4>
-            <ul className="space-y-2 text-sm">
-              <li>
-                <Link href="/" className="text-muted-foreground hover:text-primary transition-colors">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link href="/blog" className="text-muted-foreground hover:text-primary transition-colors">
-                  Blog
-                </Link>
-              </li>
-              <li>
-                <Link href="/resources" className="text-muted-foreground hover:text-primary transition-colors">
-                  Risorse
-                </Link>
-              </li>
-              <li>
-                <Link href="#contact" className="text-muted-foreground hover:text-primary transition-colors">
-                  Contatti
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-semibold mb-4">Servizi</h4>
-            <ul className="space-y-2 text-sm">
-              <li className="text-muted-foreground">Gestione del Peso</li>
-              <li className="text-muted-foreground">Nutrizione Sportiva</li>
-              <li className="text-muted-foreground">Malattie Croniche</li>
-              <li className="text-muted-foreground">Salute Digestiva</li>
+            <h4 className="font-semibold mb-4">Informazioni di Contatto</h4>
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>Email: federica.franchi@nutrizione.it</li>
+              <li>Telefono: +39 123 456 7890</li>
+              <li>Studio: Via Roma 123, 20100 Milano, Italia</li>
+              <li>Orari: Lun - Ven: 9:00 - 18:00</li>
             </ul>
           </div>
 

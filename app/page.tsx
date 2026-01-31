@@ -3,7 +3,6 @@ import { Hero } from "@/components/landing/hero"
 import { About } from "@/components/landing/about"
 import { Services } from "@/components/landing/services"
 import { Testimonials } from "@/components/landing/testimonials"
-import { CTA } from "@/components/landing/cta"
 import { Footer } from "@/components/footer"
 
 export default function HomePage() {
@@ -15,7 +14,6 @@ export default function HomePage() {
         <About />
         <Services />
         <Testimonials />
-        <CTA />
       </main>
       <Footer />
     </div>

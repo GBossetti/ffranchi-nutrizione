@@ -43,7 +43,7 @@ export function Services() {
   return (
     <section className="py-20 md:py-32 bg-gradient-to-b from-accent/20 via-secondary/10 to-background">
       <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-3xl text-center mb-16 animate-fade-in-up">
+        <div className="mx-auto max-w-3xl text-center mb-16">
           <h2 className="text-3xl font-bold tracking-tight text-balance md:text-4xl lg:text-5xl mb-4">
             Servizi e Specializzazioni
           </h2>
@@ -56,8 +56,7 @@ export function Services() {
           {services.map((service, index) => (
             <Card
               key={service.title}
-              className="border-2 hover:border-primary/50 hover:shadow-xl hover:scale-105 transition-all duration-300 animate-scale-in bg-card/80 backdrop-blur-sm"
-              style={{ animationDelay: `${index * 0.1}s` }}
+              className="border-2 hover:border-primary/50 hover:shadow-xl transition-shadow duration-300 bg-card/80 backdrop-blur-sm"
             >
               <CardHeader>
                 <div className="rounded-full bg-primary/20 p-3 w-fit mb-2">
