@@ -2,7 +2,7 @@ import Link from "next/link"
 
 export function Hero() {
   return (
-    <section className="bg-[#ffc09f] relative overflow-hidden pt-16 pb-28 md:pt-24 md:pb-36">
+    <section id="hero" aria-label="Presentazione" className="bg-[#ffc09f] relative overflow-hidden pt-20 pb-36 md:pt-28 md:pb-48">
       {/* Subtle gold gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-br from-[#ffee93]/20 via-transparent to-[#a0ced9]/10 pointer-events-none" />
 
@@ -58,7 +58,6 @@ export function Hero() {
 
           <div className="flex justify-center lg:justify-end">
             <div className="relative">
-              {/* Decorative gold ring behind photo */}
               <div className="absolute inset-0 rounded-full bg-[#ffee93]/40 scale-[1.08]" />
               <div className="w-72 h-72 md:w-[340px] md:h-[340px] rounded-full overflow-hidden shadow-2xl relative z-10 ring-4 ring-white/60">
                 <img
@@ -66,19 +65,6 @@ export function Hero() {
                   alt="Dott.ssa Federica Franchi"
                   className="w-full h-full object-cover object-top"
                 />
-              </div>
-              <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-lg px-5 py-3.5 flex items-center gap-3 z-20">
-                <div className="w-8 h-8 rounded-full bg-[#a0ced9]/40 flex items-center justify-center text-[#3d6b78] font-bold text-xs">
-                  10+
-                </div>
-                <div>
-                  <p className="text-xs font-semibold text-foreground leading-none">Anni di esperienza</p>
-                  <p className="text-xs text-muted-foreground mt-0.5">Nutrizionista certificata</p>
-                </div>
-              </div>
-              <div className="absolute -top-4 -right-4 bg-[#fcf5c7] rounded-2xl shadow-lg px-5 py-3.5 z-20">
-                <p className="text-xs font-semibold text-foreground leading-none">500+</p>
-                <p className="text-xs text-muted-foreground mt-0.5">Pazienti seguiti</p>
               </div>
             </div>
           </div>

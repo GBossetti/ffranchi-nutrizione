@@ -2,7 +2,7 @@ import Link from "next/link"
 
 export function Prenota() {
   return (
-    <section id="prenota" className="py-16 md:py-24" style={{ backgroundColor: "#ffc09f" }}>
+    <section id="prenota" className="py-20 md:py-32" style={{ backgroundColor: "#ffc09f" }}>
       {/* Gold shimmer stripe */}
       <div className="h-px w-full mb-12 mx-auto max-w-xs" style={{ background: "linear-gradient(to right, transparent, #ffee93, transparent)" }} />
 

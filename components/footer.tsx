@@ -34,15 +34,15 @@ export function Footer() {
         {/* Gold divider */}
         <div className="h-px w-48 mx-auto mb-6" style={{ background: "linear-gradient(to right, transparent, #ffee93, transparent)" }} />
 
-        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-muted-foreground mb-6 tracking-wide">
-          <span>federica.franchi@nutrizione.it</span>
+        <address className="not-italic flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-muted-foreground mb-6 tracking-wide">
+          <a href="mailto:federica.franchi@nutrizione.it" className="hover:text-foreground transition-colors duration-200">federica.franchi@nutrizione.it</a>
           <span className="text-muted-foreground/30">·</span>
-          <span>+39 123 456 7890</span>
+          <a href="tel:+391234567890" className="hover:text-foreground transition-colors duration-200">+39 123 456 7890</a>
           <span className="text-muted-foreground/30">·</span>
           <span>Via Roma 123, 20100 Milano</span>
           <span className="text-muted-foreground/30">·</span>
           <span>Lun–Ven 9:00–18:00</span>
-        </div>
+        </address>
 
         <p className="text-center text-xs" style={{ color: "#bbb" }}>
           © {new Date().getFullYear()} Dott.ssa Federica Franchi. Tutti i diritti riservati.

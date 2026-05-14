@@ -9,7 +9,7 @@ export function PercheLaNutrizione() {
   ]
 
   return (
-    <section className="py-20 md:py-28 bg-white relative overflow-hidden">
+    <section id="perche-nutrizione" aria-labelledby="perche-heading" className="py-24 md:py-36 bg-white relative overflow-hidden">
       {/* Gold-tinted BENESSERE watermark */}
       <div
         className="absolute inset-0 flex items-center justify-center pointer-events-none select-none"
@@ -24,7 +24,7 @@ export function PercheLaNutrizione() {
       </div>
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
-        <h2 className="font-display text-3xl md:text-4xl text-foreground text-center mb-14 tracking-[0.05em]">
+        <h2 id="perche-heading" className="font-display text-3xl md:text-4xl text-foreground text-center mb-14 tracking-[0.05em]">
           Perché affidarsi a una nutrizionista
         </h2>
 

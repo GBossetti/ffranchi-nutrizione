@@ -38,7 +38,7 @@ const testimonials = [
 
 function Stars({ count }: { count: number }) {
   return (
-    <div className="flex gap-0.5">
+    <div className="flex gap-0.5" role="img" aria-label={`${count} su 5 stelle`}>
       {Array.from({ length: count }).map((_, i) => (
         <svg key={i} width="13" height="13" viewBox="0 0 13 13" fill="#ffee93">
           <path d="M6.5 1L7.99 4.64L12 5.01L9.1 7.6L9.97 11.5L6.5 9.39L3.03 11.5L3.9 7.6L1 5.01L5.01 4.64L6.5 1Z" />
@@ -50,7 +50,7 @@ function Stars({ count }: { count: number }) {
 
 export function Testimonials() {
   return (
-    <section id="testimonianze" className="py-20 md:py-24" style={{ backgroundColor: "#fcf5c7" }}>
+    <section id="testimonianze" className="py-24 md:py-32" style={{ backgroundColor: "#fcf5c7" }}>
       <div className="max-w-6xl mx-auto px-6">
         <h2 className="font-display text-2xl md:text-3xl text-foreground mb-10 tracking-[0.05em]">
           Cosa dicono i miei pazienti
