@@ -1,110 +1,93 @@
-import { Award, BookOpen, Heart, Users } from "lucide-react"
-
 export function About() {
   const credentials = [
-    {
-      icon: Award,
-      title: "Nutrizionista Certificata",
-      description: "Certificata con oltre 10 anni di esperienza",
-    },
-    {
-      icon: BookOpen,
-      title: "Basato sull'Evidenza",
-      description: "Approccio fondato sulla scienza nutrizionale più recente",
-    },
-    {
-      icon: Heart,
-      title: "Cura Olistica",
-      description: "Affrontando mente, corpo e fattori dello stile di vita",
-    },
-    {
-      icon: Users,
-      title: "Piani Personalizzati",
-      description: "Strategie su misura per le tue esigenze uniche",
-    },
+    "Biologa Nutrizionista iscritta all'Albo",
+    "Laurea Magistrale in Scienze della Nutrizione",
+    "10+ anni di esperienza clinica",
+    "Specialista in nutrizione clinica e sportiva",
+    "Membro Ordine Nazionale dei Biologi",
+    "Associazione Italiana di Dietetica e Nutrizione Clinica",
   ]
 
   return (
-    <section id="about" className="py-20 md:py-32">
-      <div className="container mx-auto px-4">
-        <div className="mx-auto max-w-3xl text-center mb-16">
-          <h2 className="text-3xl font-bold tracking-tight text-balance md:text-4xl lg:text-5xl mb-4">
-            Chi Sono - Dott.ssa Federica Franchi
-          </h2>
-          <p className="text-lg text-muted-foreground text-pretty leading-relaxed">
-            Con oltre un decennio di esperienza in nutrizione clinica e coaching del benessere, sono appassionata di
-            dare alle persone il potere di prendere il controllo della loro salute attraverso strategie nutrizionali
-            sostenibili e basate sulla scienza.
-          </p>
-        </div>
+    <section id="chi-sono" className="relative bg-white overflow-hidden">
 
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4 mb-16">
-          {credentials.map((item) => (
-            <div
-              key={item.title}
-              className="flex flex-col items-center text-center space-y-3 p-6 rounded-xl bg-accent/50 hover:bg-accent transition-colors"
-            >
-              <div className="rounded-full bg-primary/10 p-3">
-                <item.icon className="h-6 w-6 text-primary" />
-              </div>
-              <h3 className="font-semibold">{item.title}</h3>
-              <p className="text-sm text-muted-foreground">{item.description}</p>
-            </div>
-          ))}
+      {/* Peach wave top */}
+      <div className="bg-[#ffc09f] h-24 md:h-32 relative">
+        <div className="absolute bottom-0 left-0 w-full overflow-hidden" style={{ lineHeight: 0 }}>
+          <svg
+            viewBox="0 0 1440 70"
+            xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="none"
+            style={{ display: "block", width: "100%", height: "70px" }}
+          >
+            <path
+              d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z"
+              fill="white"
+            />
+          </svg>
         </div>
+      </div>
 
-        <div className="rounded-2xl bg-gradient-to-br from-primary/5 to-secondary/5 p-8 md:p-12">
-          <div className="grid gap-8 lg:grid-cols-2 items-center">
-            <div>
-              <h3 className="text-2xl font-bold mb-4">La Mia Filosofia</h3>
-              <p className="text-muted-foreground leading-relaxed mb-4">
-                Credo che la nutrizione non sia uguale per tutti. Ogni persona ha esigenze, preferenze e obiettivi
-                unici. Il mio approccio combina la scienza nutrizionale basata sull'evidenza con cambiamenti pratici e
-                sostenibili dello stile di vita che si integrano perfettamente nella tua routine quotidiana.
-              </p>
-              <p className="text-muted-foreground leading-relaxed">
-                Che tu stia gestendo una condizione cronica, ottimizzando le prestazioni atletiche o semplicemente
-                cercando di sentirti al meglio, sono qui per guidarti in ogni fase del percorso con compassione,
-                competenza e supporto personalizzato.
-              </p>
-            </div>
-            <div className="space-y-4">
-              <div className="flex items-start gap-4">
-                <div className="rounded-full bg-primary/10 p-2 mt-1">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                </div>
-                <div>
-                  <h4 className="font-semibold mb-1">Formazione</h4>
-                  <p className="text-sm text-muted-foreground">
-                    Laurea Magistrale in Scienze della Nutrizione, Dietista Nutrizionista Iscritta all'Albo
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="rounded-full bg-primary/10 p-2 mt-1">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                </div>
-                <div>
-                  <h4 className="font-semibold mb-1">Specializzazioni</h4>
-                  <p className="text-sm text-muted-foreground">
-                    Gestione del Peso, Nutrizione Sportiva, Salute Digestiva, Gestione delle Malattie Croniche
-                  </p>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="rounded-full bg-primary/10 p-2 mt-1">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                </div>
-                <div>
-                  <h4 className="font-semibold mb-1">Associazioni</h4>
-                  <p className="text-sm text-muted-foreground">
-                    Ordine Nazionale dei Biologi, Associazione Italiana di Dietetica e Nutrizione Clinica
-                  </p>
-                </div>
-              </div>
+      <div className="max-w-6xl mx-auto px-6 pb-20 -mt-4">
+
+        <div className="grid lg:grid-cols-2 gap-10 items-center mb-14">
+
+          {/* Warm dark card */}
+          <div className="rounded-2xl p-8 md:p-10 text-white" style={{ backgroundColor: "#3d2b1f" }}>
+            <p className="text-xs font-medium tracking-[0.2em] uppercase mb-4" style={{ color: "#ffee93", opacity: 0.8 }}>
+              La tua
+            </p>
+            <h2 className="font-display text-4xl md:text-5xl leading-tight tracking-[0.06em]">
+              Biologa
+              <br />
+              Nutrizionista
+            </h2>
+            <div className="mt-6 w-12 h-px" style={{ backgroundColor: "#ffee93", opacity: 0.4 }} />
+            <p className="mt-4 text-sm tracking-wide" style={{ opacity: 0.6 }}>
+              Dott.ssa Federica Franchi
+            </p>
+          </div>
+
+          {/* Photo with decorative rings */}
+          <div className="flex justify-center">
+            <div className="relative w-64 h-64 md:w-72 md:h-72">
+              <div className="absolute inset-0 rounded-full border-2 scale-[1.12]" style={{ borderColor: "#a0ced9", opacity: 0.5 }} />
+              <div className="absolute inset-0 rounded-full border scale-[1.25]" style={{ borderColor: "#ffee93", opacity: 0.4 }} />
+              <img
+                src="/images/design-mode/image.png"
+                alt="Dott.ssa Federica Franchi"
+                className="w-full h-full rounded-full object-cover object-top relative z-10 shadow-xl"
+              />
             </div>
           </div>
         </div>
+
+        {/* Bio + credentials */}
+        <div className="grid lg:grid-cols-2 gap-12">
+          <div className="space-y-4 text-muted-foreground leading-relaxed text-sm font-light">
+            <p>
+              Credo che la nutrizione non sia uguale per tutti. Ogni persona ha esigenze,
+              preferenze e obiettivi unici. Il mio approccio combina la scienza nutrizionale
+              basata sull'evidenza con cambiamenti pratici e sostenibili dello stile di vita
+              che si integrano perfettamente nella tua routine quotidiana.
+            </p>
+            <p>
+              Che tu stia gestendo una condizione cronica, ottimizzando le prestazioni atletiche
+              o semplicemente cercando di sentirti al meglio — sono qui per guidarti in ogni
+              fase del percorso con competenza e supporto personalizzato.
+            </p>
+          </div>
+
+          <ul className="space-y-3.5">
+            {credentials.map((item) => (
+              <li key={item} className="flex items-start gap-3">
+                <span className="w-3 h-3 rounded-full mt-1.5 flex-shrink-0" style={{ backgroundColor: "#ffc09f", border: "2px solid #e8825a" }} />
+                <span className="text-sm text-muted-foreground leading-relaxed font-light">{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
       </div>
     </section>
   )

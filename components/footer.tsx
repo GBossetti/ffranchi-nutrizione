@@ -1,67 +1,52 @@
 import Link from "next/link"
-import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react"
 
 export function Footer() {
   return (
-    <footer className="border-t bg-muted/30">
-      <div className="container mx-auto px-4 py-12">
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          <div>
-            <h3 className="text-lg font-bold mb-4">Dott.ssa Federica Franchi</h3>
-            <p className="text-sm text-muted-foreground leading-relaxed">
-              Servizi nutrizionali professionali per la salute e il benessere personalizzati. Trasforma la tua vita
-              attraverso la nutrizione basata sull'evidenza scientifica.
-            </p>
-          </div>
+    <footer id="contatti" style={{ backgroundColor: "#fcf5c7" }} className="border-t border-[#ffee93]/60">
+      <div className="max-w-6xl mx-auto px-6 py-12">
 
-          <div>
-            <h4 className="font-semibold mb-4">Informazioni di Contatto</h4>
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              <li>Email: federica.franchi@nutrizione.it</li>
-              <li>Telefono: +39 123 456 7890</li>
-              <li>Studio: Via Roma 123, 20100 Milano, Italia</li>
-              <li>Orari: Lun - Ven: 9:00 - 18:00</li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-semibold mb-4">Seguimi</h4>
-            <div className="flex gap-4 flex-wrap">
-              <a
-                href="#"
-                className="rounded-full bg-primary/10 p-2 text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
-                aria-label="Facebook"
-              >
-                <Facebook className="h-5 w-5" />
-              </a>
-              <a
-                href="#"
-                className="rounded-full bg-primary/10 p-2 text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
-                aria-label="Instagram"
-              >
-                <Instagram className="h-5 w-5" />
-              </a>
-              <a
-                href="#"
-                className="rounded-full bg-primary/10 p-2 text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
-                aria-label="LinkedIn"
-              >
-                <Linkedin className="h-5 w-5" />
-              </a>
-              <a
-                href="#"
-                className="rounded-full bg-primary/10 p-2 text-primary hover:bg-primary hover:text-primary-foreground transition-colors"
-                aria-label="Twitter"
-              >
-                <Twitter className="h-5 w-5" />
-              </a>
-            </div>
-          </div>
+        <div className="text-center mb-8">
+          <Link
+            href="/"
+            className="font-display text-4xl text-foreground tracking-[0.06em]"
+          >
+            Federica Franchi
+          </Link>
+          <p className="text-xs text-muted-foreground mt-1.5 tracking-[0.2em] uppercase font-medium">
+            Biologa Nutrizionista
+          </p>
         </div>
 
-        <div className="mt-12 pt-8 border-t text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Dott.ssa Federica Franchi. Tutti i diritti riservati.</p>
+        <div className="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground mb-8">
+          {[
+            { label: "Chi Sono", href: "#chi-sono" },
+            { label: "Servizi", href: "#servizi" },
+            { label: "Testimonianze", href: "#testimonianze" },
+            { label: "Privacy", href: "#" },
+            { label: "Contatti", href: "#contatti" },
+          ].map(({ label, href }) => (
+            <Link key={label} href={href} className="hover:text-foreground transition-colors duration-200 tracking-wide">
+              {label}
+            </Link>
+          ))}
         </div>
+
+        {/* Gold divider */}
+        <div className="h-px w-48 mx-auto mb-6" style={{ background: "linear-gradient(to right, transparent, #ffee93, transparent)" }} />
+
+        <div className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs text-muted-foreground mb-6 tracking-wide">
+          <span>federica.franchi@nutrizione.it</span>
+          <span className="text-muted-foreground/30">·</span>
+          <span>+39 123 456 7890</span>
+          <span className="text-muted-foreground/30">·</span>
+          <span>Via Roma 123, 20100 Milano</span>
+          <span className="text-muted-foreground/30">·</span>
+          <span>Lun–Ven 9:00–18:00</span>
+        </div>
+
+        <p className="text-center text-xs" style={{ color: "#bbb" }}>
+          © {new Date().getFullYear()} Dott.ssa Federica Franchi. Tutti i diritti riservati.
+        </p>
       </div>
     </footer>
   )

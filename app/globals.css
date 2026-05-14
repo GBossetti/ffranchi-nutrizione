@@ -80,10 +80,8 @@
 }
 
 @theme inline {
-  /* Updated to Playfair Display for elegant serif typography matching design reference */
-  --font-sans: "Geist", "Geist Fallback";
-  --font-mono: "Geist Mono", "Geist Mono Fallback";
-  --font-serif: "Playfair Display", "Cormorant Garamond", "Georgia", serif;
+  --font-sans: 'Cantarell', 'Cantarell Fallback', sans-serif;
+  --font-display: 'Fjalla One', 'Fjalla One Fallback', sans-serif;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -130,6 +128,10 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-cantarell), 'Cantarell', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-fjalla), 'Fjalla One', sans-serif;
   }
 
   .prose {

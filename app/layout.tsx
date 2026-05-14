@@ -1,26 +1,25 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Geist, Geist_Mono, Playfair_Display, Abril_Fatface } from "next/font/google"
+import { Fjalla_One, Cantarell } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 
-const _geist = Geist({ subsets: ["latin"] })
-const _geistMono = Geist_Mono({ subsets: ["latin"] })
-const _playfair = Playfair_Display({
+const fjallaOne = Fjalla_One({
+  weight: "400",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-fjalla",
 })
 
-const abrilFatface = Abril_Fatface({
+const cantarell = Cantarell({
   subsets: ["latin"],
-  weight: "400",
-  variable: "--font-display",
+  weight: ["400", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-cantarell",
 })
 
 export const metadata: Metadata = {
-  title: "Dott.ssa Federica Franchi - Nutrizionista Professionista",
-  description: "Servizi nutrizionali esperti per salute e benessere personalizzati",
-  generator: "v0.app",
+  title: "Dott.ssa Federica Franchi — Biologa Nutrizionista",
+  description: "Consulenze nutrizionali personalizzate a Milano. Gestione del peso, nutrizione sportiva, benessere.",
 }
 
 export default function RootLayout({
@@ -29,8 +28,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="it">
-      <body className={`font-sans antialiased ${abrilFatface.variable}`}>
+    <html lang="it" className={`${fjallaOne.variable} ${cantarell.variable}`}>
+      <body className="font-sans antialiased">
         {children}
         <Analytics />
       </body>

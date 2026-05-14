@@ -1,82 +1,103 @@
-import { Button } from "@/components/ui/button"
-import { ArrowRight, Calendar, Sparkles } from "lucide-react"
 import Link from "next/link"
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-background via-accent/30 to-primary/10 py-24 md:py-32 lg:py-40 border-8 border-primary/40 rounded-[3rem] mx-4 my-8">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.8),transparent_50%)]" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(255,255,255,0.6),transparent_50%)]" />
+    <section className="bg-[#ffc09f] relative overflow-hidden pt-16 pb-28 md:pt-24 md:pb-36">
+      {/* Subtle gold gradient overlay */}
+      <div className="absolute inset-0 bg-gradient-to-br from-[#ffee93]/20 via-transparent to-[#a0ced9]/10 pointer-events-none" />
 
-      <div className="container relative mx-auto px-4">
-        <div className="grid gap-16 lg:grid-cols-2 lg:gap-20 items-center">
-          <div className="space-y-8">
-            <div className="inline-flex items-center gap-2 rounded-full bg-tertiary/20 px-6 py-3 text-sm font-medium text-foreground border-2 border-tertiary/40">
-              <Sparkles className="h-4 w-4" />
-              Nutrizionista Certificata & Esperta di Benessere
+      <div className="max-w-6xl mx-auto px-6 relative z-10">
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+
+          <div className="space-y-7">
+            <div
+              className="inline-flex items-center gap-2 bg-white/50 backdrop-blur-sm text-foreground/60 text-xs font-medium tracking-[0.15em] uppercase px-4 py-2 rounded-full animate-fade-up"
+              style={{ animationDelay: "0ms" }}
+            >
+              Biologa Nutrizionista · Milano
             </div>
 
-            <h1 className="text-5xl font-serif font-bold leading-[1.15] tracking-wide text-balance md:text-6xl lg:text-7xl">
-              <span className="text-foreground">Trasforma la Tua</span> <span className="text-primary">Salute</span>{" "}
-              <span className="text-foreground">Attraverso la Nutrizione Personalizzata</span>
+            <h1
+              className="font-display text-5xl md:text-6xl lg:text-[4rem] text-foreground leading-[1.15] tracking-[0.03em] animate-fade-up"
+              style={{ animationDelay: "150ms" }}
+            >
+              Nutrizione
+              <br />
+              <span className="text-[#3d6b78]">personalizzata,</span>
+              <br />
+              risultati reali.
             </h1>
 
-            <p className="text-xl text-foreground/70 text-pretty leading-relaxed max-w-xl">
-              Consulenza esperta su misura per le tue esigenze uniche. Che tu stia gestendo una condizione di salute,
-              ottimizzando le prestazioni atletiche o semplicemente cercando uno stile di vita più sano, sono qui per
-              aiutarti a raggiungere i tuoi obiettivi di benessere.
+            <p
+              className="text-base text-foreground/65 leading-relaxed max-w-md font-light animate-fade-up"
+              style={{ animationDelay: "300ms" }}
+            >
+              Consulenze su misura per le tue esigenze — gestione del peso,
+              nutrizione sportiva e benessere duraturo. Con metodo scientifico
+              e attenzione alla persona.
             </p>
 
-            <div className="flex flex-col gap-4 sm:flex-row pt-4">
-              <Button
-                size="lg"
-                className="gap-2 h-12 px-8 text-base shadow-lg hover:shadow-xl transition-shadow duration-300 rounded-full"
-                asChild
+            <div
+              className="flex flex-col sm:flex-row gap-3 pt-1 animate-fade-up"
+              style={{ animationDelay: "450ms" }}
+            >
+              <Link
+                href="#prenota"
+                className="inline-flex items-center justify-center bg-[#3d2b1f] text-white font-medium px-7 py-3.5 rounded-full hover:bg-[#5a3e2e] transition-colors duration-200 text-sm tracking-wide"
               >
-                <Link href="#contact">
-                  <Calendar className="h-5 w-5" />
-                  Prenota una Consulenza
-                </Link>
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="gap-2 h-12 px-8 text-base bg-transparent hover:bg-accent transition-colors duration-300 border-2 border-primary/40 text-foreground rounded-full"
-                asChild
+                Prenota una consulenza
+              </Link>
+              <Link
+                href="#chi-sono"
+                className="inline-flex items-center justify-center bg-white/60 backdrop-blur-sm text-foreground font-medium px-7 py-3.5 rounded-full hover:bg-white/80 transition-colors duration-200 text-sm tracking-wide"
               >
-                <Link href="#about">
-                  Scopri di Più
-                  <ArrowRight className="h-5 w-5" />
-                </Link>
-              </Button>
+                Scopri di più
+              </Link>
             </div>
           </div>
 
-          <div className="relative">
-            <div className="relative aspect-square max-w-md mx-auto overflow-hidden rounded-[2.5rem] shadow-2xl border-4 border-tertiary/40">
-              <img
-                src="/images/design-mode/image.png"
-                alt="Dottoressa Federica Franchi"
-                className="h-full w-full object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-tertiary/10 via-transparent to-transparent" />
-            </div>
-
-            <div className="absolute -bottom-8 -left-8 bg-background/95 backdrop-blur-sm rounded-3xl p-6 shadow-2xl border-4 border-tertiary/40">
-              <div className="flex items-center gap-4">
-                <div className="flex -space-x-3">
-                  <div className="h-12 w-12 rounded-full border-2 border-background bg-gradient-to-br from-primary/60 to-primary/40" />
-                  <div className="h-12 w-12 rounded-full border-2 border-background bg-gradient-to-br from-secondary/60 to-secondary/40" />
-                  <div className="h-12 w-12 rounded-full border-2 border-background bg-gradient-to-br from-tertiary/60 to-tertiary/40" />
+          <div className="flex justify-center lg:justify-end">
+            <div className="relative">
+              {/* Decorative gold ring behind photo */}
+              <div className="absolute inset-0 rounded-full bg-[#ffee93]/40 scale-[1.08]" />
+              <div className="w-72 h-72 md:w-[340px] md:h-[340px] rounded-full overflow-hidden shadow-2xl relative z-10 ring-4 ring-white/60">
+                <img
+                  src="/images/design-mode/image.png"
+                  alt="Dott.ssa Federica Franchi"
+                  className="w-full h-full object-cover object-top"
+                />
+              </div>
+              <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-lg px-5 py-3.5 flex items-center gap-3 z-20">
+                <div className="w-8 h-8 rounded-full bg-[#a0ced9]/40 flex items-center justify-center text-[#3d6b78] font-bold text-xs">
+                  10+
                 </div>
                 <div>
-                  <p className="text-3xl font-serif font-bold text-secondary">500+</p>
-                  <p className="text-sm text-foreground/60">Clienti Soddisfatti</p>
+                  <p className="text-xs font-semibold text-foreground leading-none">Anni di esperienza</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">Nutrizionista certificata</p>
                 </div>
+              </div>
+              <div className="absolute -top-4 -right-4 bg-[#fcf5c7] rounded-2xl shadow-lg px-5 py-3.5 z-20">
+                <p className="text-xs font-semibold text-foreground leading-none">500+</p>
+                <p className="text-xs text-muted-foreground mt-0.5">Pazienti seguiti</p>
               </div>
             </div>
           </div>
+
         </div>
+      </div>
+
+      <div className="absolute bottom-0 left-0 w-full overflow-hidden" style={{ lineHeight: 0 }}>
+        <svg
+          viewBox="0 0 1440 70"
+          xmlns="http://www.w3.org/2000/svg"
+          preserveAspectRatio="none"
+          style={{ display: "block", width: "100%", height: "70px" }}
+        >
+          <path
+            d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z"
+            fill="white"
+          />
+        </svg>
       </div>
     </section>
   )
