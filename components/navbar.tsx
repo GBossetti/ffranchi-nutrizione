@@ -35,15 +35,6 @@ export function Navbar() {
             ))}
           </div>
 
-          <div className="hidden md:flex">
-            <Link
-              href="#prenota"
-              className="text-sm font-medium bg-[#a0ced9] text-foreground px-5 py-2.5 rounded-full hover:bg-[#88bfcb] transition-colors duration-200 tracking-wide"
-            >
-              Prenota
-            </Link>
-          </div>
-
           <button
             className="md:hidden p-2 text-foreground"
             onClick={() => setOpen(!open)}
@@ -70,13 +61,6 @@ export function Navbar() {
                 {label}
               </Link>
             ))}
-            <Link
-              href="#prenota"
-              className="inline-block text-sm font-medium bg-[#a0ced9] text-foreground px-5 py-2.5 rounded-full mt-2"
-              onClick={() => setOpen(false)}
-            >
-              Prenota
-            </Link>
           </div>
         )}
       </div>

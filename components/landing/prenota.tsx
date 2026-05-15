@@ -48,7 +48,6 @@ export function Prenota() {
         </div>
       </div>
 
-      <div className="h-px w-full mt-12 mx-auto max-w-xs" style={{ background: "linear-gradient(to right, transparent, #ffee93, transparent)" }} />
     </section>
   )
 }
