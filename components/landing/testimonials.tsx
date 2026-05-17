@@ -1,3 +1,13 @@
+'use client'
+
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+} from "@/components/ui/carousel"
+
 const testimonials = [
   {
     name: "Giulia Rossi",
@@ -51,28 +61,34 @@ function Stars({ count }: { count: number }) {
 export function Testimonials() {
   return (
     <section id="testimonianze" className="py-24 md:py-32" style={{ backgroundColor: "#fcf5c7" }}>
-      <div className="max-w-6xl mx-auto px-6">
-        <h2 className="font-display text-2xl md:text-3xl text-foreground mb-10 tracking-[0.05em]">
+      <div className="max-w-6xl mx-auto px-6 mb-10">
+        <h2 className="font-display text-2xl md:text-3xl text-foreground tracking-[0.05em]">
           Cosa dicono i miei pazienti
         </h2>
+      </div>
 
-        <div className="flex gap-5 overflow-x-auto pb-4 snap-x snap-mandatory" style={{ scrollbarWidth: "none" }}>
-          {testimonials.map((t) => (
-            <div
-              key={t.name}
-              className="min-w-[300px] md:min-w-[340px] bg-white rounded-2xl p-6 shadow-sm snap-start flex-shrink-0 hover:-translate-y-1 hover:shadow-md transition-all duration-200 border border-[#ffc09f]/20"
-            >
-              <Stars count={t.rating} />
-              <p className="text-sm text-muted-foreground leading-relaxed mt-4 mb-5 font-light">
-                "{t.content}"
-              </p>
-              <div>
-                <p className="font-semibold text-foreground text-sm tracking-wide">{t.name}</p>
-                <p className="text-xs text-muted-foreground mt-0.5 tracking-wide">{t.role}</p>
-              </div>
-            </div>
-          ))}
-        </div>
+      <div className="max-w-6xl mx-auto px-10 md:px-16">
+        <Carousel opts={{ align: "start", loop: false }}>
+          <CarouselContent>
+            {testimonials.map((t) => (
+              <CarouselItem key={t.name} className="basis-[85%] md:basis-1/3">
+                <div className="bg-white rounded-2xl p-6 shadow-sm border border-[#ffc09f]/20 h-full">
+                  <Stars count={t.rating} />
+                  <p className="text-sm text-muted-foreground leading-relaxed mt-4 mb-5 font-light">
+                    "{t.content}"
+                  </p>
+                  <div>
+                    <p className="font-semibold text-foreground text-sm tracking-wide">{t.name}</p>
+                    <p className="text-xs text-muted-foreground mt-0.5 tracking-wide">{t.role}</p>
+                  </div>
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+
+          <CarouselPrevious className="bg-white border border-[#ffc09f] text-[#3d2b1f] hover:bg-[#ffc09f]/20 disabled:opacity-30" />
+          <CarouselNext className="bg-white border border-[#ffc09f] text-[#3d2b1f] hover:bg-[#ffc09f]/20 disabled:opacity-30" />
+        </Carousel>
       </div>
     </section>
   )
