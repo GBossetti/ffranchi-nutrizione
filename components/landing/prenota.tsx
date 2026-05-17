@@ -36,7 +36,7 @@ export function Prenota() {
             <div key={item} className="flex items-center gap-2 justify-center sm:justify-start">
               <span
                 className="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0"
-                style={{ backgroundColor: "#ffc09f25" }}
+                style={{ backgroundColor: "rgba(255,255,255,0.4)" }}
               >
                 <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
                   <path d="M1 4L3.5 6.5L9 1" stroke="#3d2b1f" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
