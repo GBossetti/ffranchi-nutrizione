@@ -11,12 +11,12 @@ export function PercheLaNutrizione() {
   return (
     <section id="perche-nutrizione" aria-labelledby="perche-heading" className="py-24 md:py-36 bg-white">
       <div className="max-w-6xl mx-auto px-6">
-        <h2 id="perche-heading" className="font-display text-3xl md:text-4xl text-foreground mb-14 tracking-[0.05em]">
+        <h2 id="perche-heading" className="font-display text-3xl md:text-4xl text-foreground mb-14 tracking-[0.05em] reveal">
           Perché affidarsi a una nutrizionista
         </h2>
 
         <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div className="space-y-5">
+          <div className="space-y-5 reveal">
             {benefits.map((benefit) => (
               <div key={benefit} className="flex items-center gap-4 group">
                 <span
@@ -38,7 +38,7 @@ export function PercheLaNutrizione() {
             ))}
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 gap-3 reveal">
             {[
               { src: "/images/chivo_1.png", alt: "Risotto piselli e carote" },
               { src: "/images/chivo_2.png", alt: "Frittata e broccoli" },

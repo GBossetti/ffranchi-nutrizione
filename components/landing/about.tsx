@@ -16,7 +16,7 @@ export function About() {
         <div className="grid lg:grid-cols-2 gap-10 items-center mb-14">
 
           {/* Warm dark card */}
-          <div className="rounded-2xl p-8 md:p-10 text-white" style={{ backgroundColor: "#3d2b1f" }}>
+          <div className="rounded-2xl p-8 md:p-10 text-white reveal" style={{ backgroundColor: "#3d2b1f" }}>
             <p className="text-xs font-medium tracking-[0.2em] uppercase mb-4" style={{ color: "#ffee93", opacity: 0.8 }}>
               Biologa Nutrizionista
             </p>
@@ -32,7 +32,7 @@ export function About() {
           </div>
 
           {/* Photo with decorative rings */}
-          <div className="flex justify-center">
+          <div className="flex justify-center reveal">
             <div className="relative w-64 h-64 md:w-72 md:h-72">
               <div className="absolute inset-0 rounded-full border-2 scale-[1.12]" style={{ borderColor: "#a0ced9", opacity: 0.5 }} />
               <div className="absolute inset-0 rounded-full border scale-[1.25]" style={{ borderColor: "#ffee93", opacity: 0.4 }} />
@@ -47,7 +47,7 @@ export function About() {
 
         {/* Bio + credentials */}
         <div className="grid lg:grid-cols-2 gap-12">
-          <div className="space-y-4 text-muted-foreground leading-relaxed text-base">
+          <div className="space-y-4 text-muted-foreground leading-relaxed text-base reveal">
             <p>
               Credo che la nutrizione non sia uguale per tutti. Ogni persona ha esigenze,
               preferenze e obiettivi unici. Il mio approccio combina la scienza nutrizionale
@@ -61,7 +61,7 @@ export function About() {
             </p>
           </div>
 
-          <ul className="space-y-3.5">
+          <ul className="space-y-3.5 reveal">
             {credentials.map((item) => (
               <li key={item} className="flex items-start gap-3">
                 <span className="w-3 h-3 rounded-full mt-1.5 flex-shrink-0" style={{ backgroundColor: "#ffc09f", border: "2px solid #e8825a" }} />

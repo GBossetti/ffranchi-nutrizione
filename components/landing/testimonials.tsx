@@ -62,12 +62,12 @@ export function Testimonials() {
   return (
     <section id="testimonianze" className="py-24 md:py-32 bg-white">
       <div className="max-w-6xl mx-auto px-6 mb-10">
-        <h2 className="font-display text-3xl md:text-4xl text-foreground tracking-[0.05em]">
+        <h2 className="font-display text-3xl md:text-4xl text-foreground tracking-[0.05em] reveal">
           Cosa dicono i miei pazienti
         </h2>
       </div>
 
-      <div className="max-w-6xl mx-auto px-10 md:px-16">
+      <div className="max-w-6xl mx-auto px-10 md:px-16 reveal">
         <Carousel opts={{ align: "start", loop: false }}>
           <CarouselContent>
             {testimonials.map((t) => (

@@ -6,7 +6,7 @@ export function Prenota() {
       {/* Gold shimmer stripe */}
       <div className="h-px w-full mb-12 mx-auto max-w-xs" style={{ background: "linear-gradient(to right, transparent, #ffee93, transparent)" }} />
 
-      <div className="max-w-3xl mx-auto px-6 text-center">
+      <div className="max-w-3xl mx-auto px-6 text-center reveal">
         <p className="text-foreground/50 text-xs font-medium tracking-[0.2em] uppercase mb-4">
           Inizia il tuo percorso
         </p>
