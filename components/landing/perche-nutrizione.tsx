@@ -20,13 +20,13 @@ export function PercheLaNutrizione() {
             {benefits.map((benefit) => (
               <div key={benefit} className="flex items-center gap-4 group">
                 <span
-                  className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-colors"
-                  style={{ backgroundColor: "#adf7b620" }}
+                  className="w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0"
+                  style={{ backgroundColor: "#ffc09f25" }}
                 >
                   <svg width="12" height="10" viewBox="0 0 12 10" fill="none">
                     <path
                       d="M1 5L4.5 8.5L11 1"
-                      stroke="#2d7a45"
+                      stroke="#3d2b1f"
                       strokeWidth="1.8"
                       strokeLinecap="round"
                       strokeLinejoin="round"

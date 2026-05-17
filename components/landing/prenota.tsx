@@ -36,10 +36,10 @@ export function Prenota() {
             <div key={item} className="flex items-center gap-2 justify-center sm:justify-start">
               <span
                 className="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0"
-                style={{ backgroundColor: "#adf7b640" }}
+                style={{ backgroundColor: "#ffc09f25" }}
               >
                 <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-                  <path d="M1 4L3.5 6.5L9 1" stroke="#2d7a45" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M1 4L3.5 6.5L9 1" stroke="#3d2b1f" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </span>
               <span className="tracking-wide">{item}</span>
