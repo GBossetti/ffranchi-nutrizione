@@ -32,7 +32,7 @@ export function Services() {
   ]
 
   return (
-    <section id="servizi" className="py-20 md:py-32 bg-white">
+    <section id="servizi" className="py-20 md:py-32 bg-background">
       <div className="max-w-5xl mx-auto px-6 space-y-20 md:space-y-28">
 
         {/* Specializations — minimal dot grid, no emojis */}
