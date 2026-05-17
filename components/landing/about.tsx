@@ -9,26 +9,9 @@ export function About() {
   ]
 
   return (
-    <section id="chi-sono" className="relative bg-white overflow-hidden">
+    <section id="chi-sono" className="bg-white">
 
-      {/* Peach wave top */}
-      <div className="bg-[#ffc09f] h-24 md:h-32 relative">
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden" style={{ lineHeight: 0 }}>
-          <svg
-            viewBox="0 0 1440 70"
-            xmlns="http://www.w3.org/2000/svg"
-            preserveAspectRatio="none"
-            style={{ display: "block", width: "100%", height: "70px" }}
-          >
-            <path
-              d="M0,35 C240,70 480,0 720,35 C960,70 1200,0 1440,35 L1440,70 L0,70 Z"
-              fill="white"
-            />
-          </svg>
-        </div>
-      </div>
-
-      <div className="max-w-6xl mx-auto px-6 pb-24 md:pb-36 -mt-4">
+      <div className="max-w-6xl mx-auto px-6 py-24 md:py-36">
 
         <div className="grid lg:grid-cols-2 gap-10 items-center mb-14">
 
