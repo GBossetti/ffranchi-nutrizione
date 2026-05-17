@@ -11,7 +11,7 @@ export function PercheLaNutrizione() {
   return (
     <section id="perche-nutrizione" aria-labelledby="perche-heading" className="py-24 md:py-36 bg-white">
       <div className="max-w-6xl mx-auto px-6">
-        <h2 id="perche-heading" className="font-display text-3xl md:text-4xl text-foreground text-center mb-14 tracking-[0.05em]">
+        <h2 id="perche-heading" className="font-display text-3xl md:text-4xl text-foreground mb-14 tracking-[0.05em]">
           Perché affidarsi a una nutrizionista
         </h2>
 

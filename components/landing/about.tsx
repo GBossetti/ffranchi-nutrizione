@@ -18,16 +18,16 @@ export function About() {
           {/* Warm dark card */}
           <div className="rounded-2xl p-8 md:p-10 text-white" style={{ backgroundColor: "#3d2b1f" }}>
             <p className="text-xs font-medium tracking-[0.2em] uppercase mb-4" style={{ color: "#ffee93", opacity: 0.8 }}>
-              La tua
+              Biologa Nutrizionista
             </p>
             <h2 className="font-display text-4xl md:text-5xl leading-tight tracking-[0.06em]">
-              Biologa
+              Federica
               <br />
-              Nutrizionista
+              Franchi
             </h2>
             <div className="mt-6 w-12 h-px" style={{ backgroundColor: "#ffee93", opacity: 0.4 }} />
             <p className="mt-4 text-sm tracking-wide" style={{ opacity: 0.6 }}>
-              Dott.ssa Federica Franchi
+              Dott.ssa · Milano
             </p>
           </div>
 
@@ -47,7 +47,7 @@ export function About() {
 
         {/* Bio + credentials */}
         <div className="grid lg:grid-cols-2 gap-12">
-          <div className="space-y-4 text-muted-foreground leading-relaxed text-sm font-light">
+          <div className="space-y-4 text-muted-foreground leading-relaxed text-base">
             <p>
               Credo che la nutrizione non sia uguale per tutti. Ogni persona ha esigenze,
               preferenze e obiettivi unici. Il mio approccio combina la scienza nutrizionale

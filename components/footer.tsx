@@ -23,7 +23,7 @@ export function Footer() {
             { label: "Servizi", href: "#servizi" },
             { label: "Testimonianze", href: "#testimonianze" },
             { label: "Privacy", href: "#" },
-            { label: "Contatti", href: "#contatti" },
+            { label: "Prenota", href: "#prenota" },
           ].map(({ label, href }) => (
             <Link key={label} href={href} className="hover:text-white transition-colors duration-200 tracking-wide">
               {label}

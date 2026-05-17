@@ -62,7 +62,7 @@ export function Testimonials() {
   return (
     <section id="testimonianze" className="py-24 md:py-32" style={{ backgroundColor: "#fcf5c7" }}>
       <div className="max-w-6xl mx-auto px-6 mb-10">
-        <h2 className="font-display text-2xl md:text-3xl text-foreground tracking-[0.05em]">
+        <h2 className="font-display text-3xl md:text-4xl text-foreground tracking-[0.05em]">
           Cosa dicono i miei pazienti
         </h2>
       </div>
@@ -86,8 +86,8 @@ export function Testimonials() {
             ))}
           </CarouselContent>
 
-          <CarouselPrevious className="bg-white border border-[#ffc09f] text-[#3d2b1f] hover:bg-[#ffc09f]/20 disabled:opacity-30" />
-          <CarouselNext className="bg-white border border-[#ffc09f] text-[#3d2b1f] hover:bg-[#ffc09f]/20 disabled:opacity-30" />
+          <CarouselPrevious className="bg-[#3d2b1f] border-[#3d2b1f] text-white hover:bg-[#5a3e2e] hover:border-[#5a3e2e] disabled:opacity-30" />
+          <CarouselNext className="bg-[#3d2b1f] border-[#3d2b1f] text-white hover:bg-[#5a3e2e] hover:border-[#5a3e2e] disabled:opacity-30" />
         </Carousel>
       </div>
     </section>

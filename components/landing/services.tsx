@@ -37,7 +37,7 @@ export function Services() {
 
         {/* Specializations — minimal dot grid, no emojis */}
         <div className="bg-[#ffc09f] rounded-3xl py-12 px-8 md:px-14">
-          <h2 className="font-display text-2xl md:text-3xl text-foreground mb-1 tracking-[0.05em]">
+          <h2 className="font-display text-3xl md:text-4xl text-foreground mb-1 tracking-[0.05em]">
             Le mie specializzazioni
           </h2>
           <p className="text-foreground/55 text-sm mb-10 tracking-wide">
@@ -58,12 +58,12 @@ export function Services() {
 
         {/* How I work — numbered text cards, no stock images */}
         <div>
-          <h2 className="font-display text-2xl md:text-3xl text-foreground mb-12 md:mb-14 tracking-[0.05em]">
+          <h2 className="font-display text-3xl md:text-4xl text-foreground mb-12 md:mb-14 tracking-[0.05em]">
             Come lavoro con te
           </h2>
-          <div className="grid md:grid-cols-2 gap-0">
+          <div className="grid md:grid-cols-2 gap-x-10">
             {approccio.map((item, index) => (
-              <div key={item.title} className="flex items-start gap-5 pb-10 md:pb-12 md:pr-10">
+              <div key={item.title} className="flex items-start gap-5 pb-10 md:pb-12">
                 <span
                   className="font-display text-5xl md:text-6xl leading-none flex-shrink-0 select-none"
                   style={{ color: "#ffc09f" }}
