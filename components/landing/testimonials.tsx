@@ -28,7 +28,7 @@ const testimonials = [
     role: "Professionista",
     content:
       "Ha reso la pianificazione dei pasti semplice e adattata al mio programma frenetico. Ho più energia, dormo meglio e mi sento finalmente in controllo della mia salute.",
-    rating: 5,
+    rating: 4,
   },
   {
     name: "Marco Bianchi",
@@ -42,7 +42,7 @@ const testimonials = [
     role: "Sindrome dell'Intestino Irritabile",
     content:
       "Dopo anni di problemi digestivi, mi ha aiutato a identificare gli alimenti scatenanti e costruire un piano sostenibile. La qualità di vita è migliorata enormemente.",
-    rating: 5,
+    rating: 4,
   },
 ]
 
@@ -60,7 +60,7 @@ function Stars({ count }: { count: number }) {
 
 export function Testimonials() {
   return (
-    <section id="testimonianze" className="py-24 md:py-32" style={{ backgroundColor: "#fcf5c7" }}>
+    <section id="testimonianze" className="py-24 md:py-32 bg-white">
       <div className="max-w-6xl mx-auto px-6 mb-10">
         <h2 className="font-display text-3xl md:text-4xl text-foreground tracking-[0.05em]">
           Cosa dicono i miei pazienti
@@ -72,7 +72,7 @@ export function Testimonials() {
           <CarouselContent>
             {testimonials.map((t) => (
               <CarouselItem key={t.name} className="basis-[85%] md:basis-1/3">
-                <div className="bg-white rounded-2xl p-6 shadow-sm border border-[#ffc09f]/20 h-full">
+                <div className="bg-white rounded-2xl p-6 shadow-md border border-[#ffc09f]/40 h-full">
                   <Stars count={t.rating} />
                   <p className="text-sm text-muted-foreground leading-relaxed mt-4 mb-5 font-light">
                     "{t.content}"
